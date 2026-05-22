@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'LrooferTestLib'
-  s.version          = '0.0.1'
+  s.version          = '1.0.0'
   s.summary          = 'LrooferTestLib iOS Swift library.'
   s.description      = 'A versioned CocoaPods Swift library for iOS.'
   s.homepage         = 'https://github.com/lroofer/testCocoapodsVersioning'

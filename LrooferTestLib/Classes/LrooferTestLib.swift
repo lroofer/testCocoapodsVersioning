@@ -1,7 +1,7 @@
 import Foundation
 
 public class LrooferTestLib {
-    public static let version = "0.0.1"
+    public static let version = "1.0.0"
 
     public init() {}
 
